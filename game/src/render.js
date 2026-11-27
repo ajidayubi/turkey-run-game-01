@@ -441,9 +441,9 @@ function drawHud(ctx, world, ui) {
   rr(ctx, MUTE_BUTTON.x, MUTE_BUTTON.y, MUTE_BUTTON.w, MUTE_BUTTON.h, 8);
   ctx.fill();
   ctx.fillStyle = '#fff';
-  ctx.font = 'bold 16px sans-serif';
+  ctx.font = 'bold 14px sans-serif';
   ctx.textAlign = 'center';
-  ctx.fillText(ui.muted ? 'MUTE 🔇' : 'SOUND 🔊', MUTE_BUTTON.x + 26, MUTE_BUTTON.y + 19);
+  ctx.fillText(ui.muted ? 'MUTED' : 'SOUND', MUTE_BUTTON.x + MUTE_BUTTON.w / 2, MUTE_BUTTON.y + 19);
 }
 
 function drawButton(ctx, rect, label) {
@@ -506,10 +506,10 @@ function drawEnd(ctx, world, ui) {
     ctx.fillText('The farmer got you...', 640, 470);
   } else {
     drawTurkey(ctx, world, 640, GROUND_Y - 40, 2.0, { runPhase: 0 });
-    ctx.fillStyle = '#7d9b3a';
+    ctx.fillStyle = '#a8e063';
     ctx.font = 'bold 20px sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('Free at last — no Thanksgiving table for this bird!', 640, 470);
+    ctx.fillText('Free at last — no Thanksgiving table for this bird!', 640, 400);
   }
   ctx.textAlign = 'center';
   ctx.fillStyle = escaped ? '#a8e063' : '#ff8a7a';

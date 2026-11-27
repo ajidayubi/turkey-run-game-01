@@ -27,4 +27,4 @@ export const FEATHER_BURST_S = 1.5; // seconds of extra speed from a feather
 export const SPAWN_X = 1420; // screen x where new hazards appear
 export const START_BUTTON = { x: 490, y: 516, w: 300, h: 64 };
 export const RESTART_BUTTON = { x: 490, y: 556, w: 300, h: 64 };
-export const MUTE_BUTTON = { x: 1212, y: 16, w: 52, h: 36 };
+export const MUTE_BUTTON = { x: 1192, y: 16, w: 72, h: 36 };
